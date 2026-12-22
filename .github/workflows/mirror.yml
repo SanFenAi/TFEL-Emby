@@ -6,6 +6,8 @@ on:
       - ".github/workflows/mirror.yml"
       - "scripts/mirror.py"
   workflow_dispatch:
+  schedule:
+    - cron: "17 20 * * 0"
 
 permissions:
   contents: write
